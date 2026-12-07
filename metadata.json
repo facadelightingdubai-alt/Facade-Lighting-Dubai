@@ -1,0 +1,6 @@
+{
+  "name": "SquareCut",
+  "description": "1:1 square video clipper with multi-range timeline editing, pan/zoom crop, fit/pad framing, and batch MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

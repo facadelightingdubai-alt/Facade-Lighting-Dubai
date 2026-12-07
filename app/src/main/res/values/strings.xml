@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SquareCut</string>
+    <string name="action_pick_video">Import Video</string>
+    <string name="action_browse_files">Browse Files</string>
+    <string name="action_set_start">Set Start</string>
+    <string name="action_set_end">Set End</string>
+    <string name="action_add_clip">Add Clip</string>
+    <string name="action_update_clip">Update Clip</string>
+    <string name="action_export_all">Cut &amp; Export All</string>
+    <string name="action_cancel_export">Cancel Export</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+    <string name="empty_studio_title">SquareCut Studio</string>
+    <string name="empty_studio_subtitle">Import any video to slice multiple 1:1 square clips with precision timing, pan &amp; zoom crop, or blur-padded framing.</string>
+    <string name="error_invalid_range">Start time must be earlier than end time (min 0.10s) and within video duration.</string>
+</resources>
